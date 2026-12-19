@@ -52,8 +52,8 @@
       '<h3>Thanks &#8212; your request is in.</h3>' +
       '<p>We\'ll email you back within 1 business day with any questions ' +
       'and next steps.</p>' +
-      '<p>Need it handled sooner? Call or text ' +
-      '<a href="tel:14123535341">412-353-5341</a>.</p>';
+      '<p class="nh-form-sooner">Need something sooner? ' +
+      '<a href="sms:+14123535341">Text us at 412-353-5341</a></p>';
 
     form.parentNode.replaceChild(box, form);
     box.focus();

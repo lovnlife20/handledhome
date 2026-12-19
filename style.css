@@ -1563,7 +1563,10 @@ body.nh .nh-form-success p {
 }
 body.nh .nh-form-success p:last-child { margin-bottom: 0; }
 body.nh .nh-form-success a { color: var(--nh-orange); font-weight: 700; }
-body.nh .nh-modal-card .nh-form-success { margin: 0; }
+/* In the popup the card already has padding, so keep the inner box slim on phones. */
+body.nh .nh-modal-card .nh-form-success { margin: 0; padding: 4px 0 4px 14px; border-width: 0 0 0 5px; }
+/* Never split the link: one line where it fits, otherwise the whole link drops below. */
+body.nh .nh-form-success .nh-form-sooner a { display: inline-block; white-space: nowrap; }
 
 /* CTA band */
 body.nh .cta { background: var(--nh-navy); border-radius: 0; }
@@ -1984,4 +1987,9 @@ body.nh .project-facts { display: flex; flex-wrap: wrap; gap: 8px 40px; margin: 
 body.nh .work-section { scroll-margin-top: 140px; }
 @media (max-width: 600px) {
   body.nh .biz-facts { grid-template-columns: 1fr; }
+}
+
+/* Roomier popup on small phones */
+@media (max-width: 420px) {
+  body.nh .nh-modal-card { padding: 40px 24px; }
 }
