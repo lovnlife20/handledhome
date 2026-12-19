@@ -1217,6 +1217,7 @@ details.nav-mobile-services > a:last-child { border-bottom: none; }
 .work-grid-2 img,
 .work-grid-3 img {
   width: 100%;
+  height: auto;
   aspect-ratio: 4/3;
   object-fit: cover;
   border-radius: 10px;
@@ -1234,6 +1235,7 @@ details.nav-mobile-services > a:last-child { border-bottom: none; }
 }
 .work-section .muted-center {
   text-align: left;
+  margin-left: 0;
 }
 @media (max-width: 800px) {
   .work-grid-3 { grid-template-columns: repeat(2, 1fr); }
@@ -1652,7 +1654,7 @@ body.nh .nh-footer-bottom {
   padding-top: 24px;
   border-top: 1px solid rgba(255,255,255,0.08);
   font-size: 12.5px;
-  color: #5C6672;
+  color: var(--nh-on-navy-muted);
   line-height: 1.6;
 }
 @media (max-width: 700px) {
@@ -1678,6 +1680,8 @@ body.nh .nh-modal-card {
   padding: 40px;
   position: relative;
   border-radius: 4px;
+  max-height: 100%;
+  overflow-y: auto;
 }
 body.nh .nh-modal-close {
   position: absolute;
@@ -1689,6 +1693,7 @@ body.nh .nh-modal-close {
   background: none;
   border: none;
 }
+body.nh .nh-modal-card h2,
 body.nh .nh-modal-card h3 {
   font-size: 22px;
   margin: 0 0 20px;
@@ -1788,6 +1793,7 @@ body.nh .work-card:hover .work-caption strong {
 }
 body.nh .work-card img {
   width: 100%;
+  height: auto;
   aspect-ratio: 4/3;
   object-fit: cover;
   display: block;
@@ -1944,4 +1950,38 @@ body.nh .floating-call { display: none; }
     z-index: 500;
     box-shadow: 0 4px 16px rgba(7,24,45,0.25);
   }
+}
+
+/* Footer legal links and contact-page heading */
+body.nh .nh-footer-bottom a { color: var(--nh-on-navy); text-decoration: underline; text-underline-offset: 3px; }
+body.nh .contact-info h2.contact-info-heading {
+  margin: 0 0 18px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: left;
+  color: var(--nh-text);
+}
+
+/* Headings inside the footer band (pergola project page) */
+body.nh .footer .section h2 { color: var(--nh-on-navy); }
+
+/* Business facts (homepage, About) and project facts (Our Work) */
+body.nh .biz-facts-box { max-width: 900px; margin: 34px auto 0; }
+body.nh .biz-facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px 40px;
+  margin: 0;
+}
+body.nh .biz-facts dt,
+body.nh .project-facts dt { font-size: 13px; font-weight: 700; color: var(--nh-heading); }
+body.nh .biz-facts dd,
+body.nh .project-facts dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+body.nh .biz-facts dd a,
+body.nh .project-facts dd a { color: var(--nh-blue); text-decoration: underline; text-underline-offset: 3px; }
+body.nh .project-facts { display: flex; flex-wrap: wrap; gap: 8px 40px; margin: 14px 0 0; font-size: 15px; }
+body.nh .work-section { scroll-margin-top: 140px; }
+@media (max-width: 600px) {
+  body.nh .biz-facts { grid-template-columns: 1fr; }
 }

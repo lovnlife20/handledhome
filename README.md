@@ -80,13 +80,34 @@ town page was a dead end.
 searches for that string to find a *service* page's areas paragraph will also match
 location pages. Match on `>Areas We Serve<` or skip `handyman-*` files.
 
+### Structured data (`update-structured-data.js`)
+
+```
+node update-structured-data.js
+```
+
+Single source of truth for the `https://handledhome.net/#business` entity (names, registration,
+profiles, towns, services). It writes the same node to every page, rebuilds the FAQ page's
+`FAQPage` from the visible questions, and rebuilds the project list on `our-work.html`
+from the visible projects. Re-run it after editing any of those. It replaces the stale
+`update-schema.ps1`, which should not be run.
+
+### Portfolio (`our-work.html` and `update-recent-projects.js`)
+
+Each project is a `work-section` with a unique `id`, an `<h2>`, a description, a
+`project-facts` list (project type, then location), photos with descriptive alt text, and a link to
+the matching service page. Only real, completed jobs, captioned with the true town.
+
+To add one: copy an existing section, then run `node update-recent-projects.js` (puts projects
+on the town and service pages listed in its map) followed by `node update-structured-data.js`.
+
 ## Editing checklist for adding a new service page
 
 1. Create the new `*-moon-township-pa.html` page (copy an existing service page as
    a template; keep the inline nav + footer).
 2. Add the service to the footer nav **on every page** (inline footers).
 3. Add it to the homepage (`index.html`): service card, footer link, and the
-   JSON-LD `hasOfferCatalog` + a `Service` schema entry on the new page.
+   `SERVICES` list in `update-structured-data.js` (then run it) + a `Service` schema entry on the new page.
 4. Add a `<url>` entry to `sitemap.xml`.
 5. Cross-link from related service pages: add an entry for the new page in
    `update-related-services.js`, add it as a target in a few related pages' lists

@@ -28,7 +28,10 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:url" content="https://handledhome.net/terms-of-use.html">
 <meta property="og:type" content="website">
+<meta property="og:image:alt" content="Handled Home logo and slogan: Point. Fix. Handled.">
 <meta property="og:site_name" content="Handled Home">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -36,7 +39,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=80">
+<link rel="stylesheet" href="style.css?v=81">
 
 </head>
 
@@ -45,7 +48,7 @@
 <nav class="nav">
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <img src="/handled-home-logo.svg" alt="Handled Home">
+      <img src="/handled-home-logo.svg" alt="Handled Home" width="225" height="100">
     </a>
     <div class="nav-links">
       <a href="/">Home</a>
@@ -58,8 +61,8 @@
     </div>
     <div class="nav-actions">
       <a href="tel:14123535341" class="nav-phone">412-353-5341</a>
-      <a href="/#contact" class="nav-cta" data-modal-trigger>Get a Free Estimate</a>
-      <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+      <a href="/contact/#contact" class="nav-cta" data-modal-trigger>Get a Free Estimate</a>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-mobile-menu">
         <svg width="20" height="14" viewBox="0 0 20 14" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
           <rect width="20" height="2" rx="1"/>
           <rect y="6" width="20" height="2" rx="1"/>
@@ -77,12 +80,12 @@
     <a href="/about-handled-home.html">About</a>
     <a href="/contact/">Contact</a>
     <a href="tel:14123535341">412-353-5341</a>
-    <a href="/#contact" class="nav-mobile-cta" data-modal-trigger>Get a Free Estimate</a>
+    <a href="/contact/#contact" class="nav-mobile-cta" data-modal-trigger>Get a Free Estimate</a>
   </div>
 </nav>
 
 
-<div class="page-wrap">
+<main class="page-wrap">
 
   <div class="hero-card">
 
@@ -284,37 +287,40 @@
 
   </div>
 
-  </div>
+  </main>
 <footer class="footer">
   <div class="footer-inner nh-footer-inner">
     <div class="nh-footer-col nh-footer-brand">
-      <img src="/handled-home-logo.svg" alt="Handled Home" class="footer-logo">
+      <img src="/handled-home-logo.svg" alt="Handled Home" class="footer-logo" width="225" height="100">
       <p>Locally owned handyman services based in Moon Township, serving the Pittsburgh area.</p>
     </div>
     <div class="nh-footer-col">
       <div class="nh-footer-heading">Contact</div>
       <address>
+        <div>Handled Home LLC</div>
         <div>Moon Township, PA</div>
         <div><a href="tel:14123535341">412-353-5341</a></div>
         <div><a href="mailto:info@handledhome.net">info@handledhome.net</a></div>
+        <div><a href="https://www.facebook.com/HandledHomePGH/" rel="noopener">Handled Home on Facebook</a></div>
       </address>
     </div>
     <div class="nh-footer-col">
       <div class="nh-footer-heading">Site</div>
-      <nav>
+      <nav aria-label="Footer">
         <a href="/">Home</a>
         <a href="/all-services.html">Services</a>
         <a href="/service-areas.html">Areas</a>
         <a href="/our-work.html">Our Work</a>
         <a href="/home-repair-tips.html">Home Repair Tips</a>
         <a href="/about-handled-home.html">About</a>
+        <a href="/frequently-asked-questions.html">FAQ</a>
         <a href="/our-guarantee.html">Our Guarantee</a>
         <a href="/contact/">Contact</a>
       </nav>
     </div>
   </div>
 
-  <div class="nh-footer-bottom">Insured &middot; PA Registered Home Improvement Contractor PA217831. &middot; &copy; 2026 Handled Home. All rights reserved. &middot; <a href="/privacy-policy.html">Privacy Policy</a> &middot; <a href="/terms-of-use.html">Terms of Use</a></div>
+  <div class="nh-footer-bottom">Insured &middot; PA Registered Home Improvement Contractor PA217831. &middot; &copy; 2026 Handled Home LLC. All rights reserved. &middot; <a href="/privacy-policy.html">Privacy Policy</a> &middot; <a href="/terms-of-use.html">Terms of Use</a></div>
 </footer>
 
 
@@ -326,31 +332,33 @@
   if (!btn || !menu) return;
   btn.addEventListener('click', function() {
     var open = menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
     document.body.style.overflow = open ? 'hidden' : '';
   });
   menu.querySelectorAll('a').forEach(function(link) {
     link.addEventListener('click', function() {
       menu.classList.remove('open');
+      btn.setAttribute('aria-expanded', false);
       document.body.style.overflow = '';
     });
   });
 })();
 </script>
-<script src="/tracking.js?v=4" defer></script>
+<script src="/tracking.js?v=5" defer></script>
 <div class="nh-modal-overlay" id="nh-modal">
-  <div class="nh-modal-card">
+  <div class="nh-modal-card" role="dialog" aria-modal="true" aria-labelledby="nh-modal-title">
     <button class="nh-modal-close" id="nh-modal-close" aria-label="Close">&times;</button>
-    <h3>Request a Free Estimate</h3>
+    <h2 id="nh-modal-title">Request a Free Estimate</h2>
     <form action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value="1bc639e8-2922-410a-841d-aa1ca1fb2a68">
       <input type="hidden" name="subject" value="New Estimate Request - Handled Home">
       <input type="hidden" name="redirect" value="https://handledhome.net/thank-you.html">
-      <input type="text" name="name" placeholder="Name" required>
-      <input type="tel" name="phone" placeholder="Phone" required>
-      <input type="email" name="email" placeholder="Email" required>
-      <input type="text" name="street" placeholder="Street Address" required>
-      <input type="text" name="city" placeholder="City" required>
-      <textarea name="message" rows="4" placeholder="What needs handling?"></textarea>
+      <input type="text" name="name" placeholder="Name" required aria-label="Name" autocomplete="name">
+      <input type="tel" name="phone" placeholder="Phone" required aria-label="Phone" autocomplete="tel">
+      <input type="email" name="email" placeholder="Email" required aria-label="Email" autocomplete="email">
+      <input type="text" name="street" placeholder="Street Address" required aria-label="Street Address" autocomplete="street-address">
+      <input type="text" name="city" placeholder="City" required aria-label="City" autocomplete="address-level2">
+      <textarea name="message" rows="4" placeholder="What needs handling?" aria-label="What needs handling?"></textarea>
       <button type="submit">Submit Request</button>
     </form>
   </div>
@@ -360,12 +368,20 @@
   var modal = document.getElementById('nh-modal');
   if (!modal) return;
   var closeBtn = document.getElementById('nh-modal-close');
+  var lastFocus = null;
   function openModal(e) {
+    // Let ctrl/cmd/shift-click open the contact page in a new tab as usual.
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault();
+    lastFocus = e.currentTarget;
     modal.classList.add('open');
+    var first = modal.querySelector('input:not([type="hidden"])');
+    (first || closeBtn).focus();
   }
   function closeModal() {
+    if (!modal.classList.contains('open')) return;
     modal.classList.remove('open');
+    if (lastFocus) lastFocus.focus();
   }
   document.querySelectorAll('[data-modal-trigger]').forEach(function(el) {
     el.addEventListener('click', openModal);
@@ -376,6 +392,11 @@
   });
   document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') closeModal();
+    if (e.key !== 'Tab' || !modal.classList.contains('open')) return;
+    var items = modal.querySelectorAll('a[href], button:not([disabled]), input:not([type="hidden"]), textarea');
+    var firstItem = items[0], lastItem = items[items.length - 1];
+    if (e.shiftKey && document.activeElement === firstItem) { e.preventDefault(); lastItem.focus(); }
+    else if (!e.shiftKey && document.activeElement === lastItem) { e.preventDefault(); firstItem.focus(); }
   });
 })();
 </script>

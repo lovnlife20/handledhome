@@ -1,6 +1,16 @@
+# Search engines and AI search/answer crawlers (Googlebot, Bingbot, OAI-SearchBot,
+# Claude-SearchBot, PerplexityBot and similar) may read the whole site.
 User-agent: *
 Allow: /
 
-Disallow: /thank-you.html
+# Crawlers that collect content for AI model training. Blocking these does not
+# affect Google or Bing search, or the AI search crawlers covered above.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: Applebot-Extended
+Disallow: /
 
 Sitemap: https://handledhome.net/sitemap.xml

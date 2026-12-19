@@ -40,7 +40,7 @@
   function showConfirmation(form) {
     var card = form.closest('.nh-modal-card');
     if (card) {
-      var heading = card.querySelector('h3');
+      var heading = card.querySelector('#nh-modal-title');
       if (heading) heading.style.display = 'none';
     }
 
