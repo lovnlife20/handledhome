@@ -114,7 +114,7 @@ $newFooter = @'
       </div>
     </div>
     <div class="nh-footer-fine">
-      Fully insured handyman services for repairs, installations, and home projects.<br>
+      Insured handyman services for repairs, installations, and home projects.<br>
       Services include home repairs, door installation, fixture replacement, shutter replacement, railing repair, and general handyman services in Moon Township and the Pittsburgh area.<br>
       PA Contractor Registration: PA217831
     </div>

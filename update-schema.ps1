@@ -12,7 +12,7 @@ function Get-LB {
       "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
       "@id": "https://handledhome.net/#business",
       "name": "Handled Home",
-      "description": "Fully insured handyman and home repair services in Moon Township and the Pittsburgh area. Deck repair, drywall, flooring, doors, sheds, faucets, TV mounting, smart home, and more.",
+      "description": "Insured handyman and home repair services in Moon Township and the Pittsburgh area. Deck repair, drywall, flooring, doors, sheds, faucets, TV mounting, smart home, and more.",
       "url": "https://handledhome.net/",
       "telephone": "+14123535341",
       "email": "info@handledhome.net",
@@ -87,18 +87,18 @@ foreach ($s in $svcs) {
 # ── LOCATION PAGES ─────────────────────────────────────────────────────────────
 
 $locs = @(
-  ('handyman-moon-township-pa.html','Moon Township','Handyman services in Moon Township, PA. Deck repair, drywall, flooring, doors, sheds, installations, and more. Fully insured.'),
-  ('handyman-coraopolis-pa.html','Coraopolis','Handyman services in Coraopolis, PA. Repairs, installations, and home projects. Fully insured, serving Allegheny County.'),
-  ('handyman-oakdale-pa.html','Oakdale','Handyman services in Oakdale, PA. Deck repair, drywall, flooring, doors, and installations. Fully insured.'),
-  ('handyman-sewickley-pa.html','Sewickley','Handyman services in Sewickley, PA. Deck repair, drywall, flooring, doors, sheds, and more. Fully insured.'),
-  ('handyman-robinson-pa.html','Robinson Township','Handyman services in Robinson Township, PA. Repairs, installations, and home projects. Fully insured.'),
-  ('handyman-aliquippa-pa.html','Aliquippa','Handyman services in Aliquippa, PA. Deck repair, drywall, flooring, doors, and home repairs. Fully insured.'),
-  ('handyman-ambridge-pa.html','Ambridge','Handyman services in Ambridge, PA. Repairs, installations, and home projects. Fully insured.'),
-  ('handyman-cranberry-township-pa.html','Cranberry Township','Handyman services in Cranberry Township, PA. Deck repair, drywall, flooring, doors, and more. Fully insured.'),
-  ('handyman-wexford-pa.html','Wexford','Handyman services in Wexford, PA. Repairs, installations, and home projects. Fully insured.'),
-  ('handyman-beaver-pa.html','Beaver','Handyman services in Beaver, PA. Deck repair, drywall, flooring, doors, and home repairs. Fully insured.'),
-  ('handyman-monaca-pa.html','Monaca','Handyman services in Monaca, PA. Repairs, installations, and home projects. Fully insured.'),
-  ('handyman-mt-lebanon-pa.html','Mt. Lebanon','Handyman services in Mt. Lebanon, PA. Deck repair, drywall, flooring, doors, and more. Fully insured.')
+  ('handyman-moon-township-pa.html','Moon Township','Handyman services in Moon Township, PA. Deck repair, drywall, flooring, doors, sheds, installations, and more. Insured.'),
+  ('handyman-coraopolis-pa.html','Coraopolis','Handyman services in Coraopolis, PA. Repairs, installations, and home projects. Insured, serving Allegheny County.'),
+  ('handyman-oakdale-pa.html','Oakdale','Handyman services in Oakdale, PA. Deck repair, drywall, flooring, doors, and installations. Insured.'),
+  ('handyman-sewickley-pa.html','Sewickley','Handyman services in Sewickley, PA. Deck repair, drywall, flooring, doors, sheds, and more. Insured.'),
+  ('handyman-robinson-pa.html','Robinson Township','Handyman services in Robinson Township, PA. Repairs, installations, and home projects. Insured.'),
+  ('handyman-aliquippa-pa.html','Aliquippa','Handyman services in Aliquippa, PA. Deck repair, drywall, flooring, doors, and home repairs. Insured.'),
+  ('handyman-ambridge-pa.html','Ambridge','Handyman services in Ambridge, PA. Repairs, installations, and home projects. Insured.'),
+  ('handyman-cranberry-township-pa.html','Cranberry Township','Handyman services in Cranberry Township, PA. Deck repair, drywall, flooring, doors, and more. Insured.'),
+  ('handyman-wexford-pa.html','Wexford','Handyman services in Wexford, PA. Repairs, installations, and home projects. Insured.'),
+  ('handyman-beaver-pa.html','Beaver','Handyman services in Beaver, PA. Deck repair, drywall, flooring, doors, and home repairs. Insured.'),
+  ('handyman-monaca-pa.html','Monaca','Handyman services in Monaca, PA. Repairs, installations, and home projects. Insured.'),
+  ('handyman-mt-lebanon-pa.html','Mt. Lebanon','Handyman services in Mt. Lebanon, PA. Deck repair, drywall, flooring, doors, and more. Insured.')
 )
 
 Write-Output "Location pages..."
@@ -134,7 +134,7 @@ $faqNode = @'
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "What areas do you serve?", "acceptedAnswer": { "@type": "Answer", "text": "Handled Home serves Moon Township, Coraopolis, Oakdale, Sewickley, Robinson Township, Aliquippa, Ambridge, Cranberry Township, Wexford, Beaver, Monaca, Mt. Lebanon, and nearby Pittsburgh-area communities." } },
-        { "@type": "Question", "name": "Are you insured?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Handled Home is fully insured for handyman services, repairs, installations, and home projects." } },
+        { "@type": "Question", "name": "Are you insured?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Handled Home is insured for handyman services, repairs, installations, and home projects." } },
         { "@type": "Question", "name": "Are you a registered contractor?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. PA Contractor Registration number: PA217831." } },
         { "@type": "Question", "name": "Do you offer free estimates?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Request a free estimate through the website, by calling 412-353-5341, or by texting project photos directly to that number." } },
         { "@type": "Question", "name": "Can I provide my own materials?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Homeowners can supply fixtures, flooring, fans, faucets, doors, or other materials. Have them on hand before the appointment." } },
