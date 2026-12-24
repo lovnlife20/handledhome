@@ -31,7 +31,8 @@ const SERVICES = ['Deck Repair and Building', 'Drywall Repair', 'Door and Trim R
   'Playset Installation', 'Fixture Replacement', 'Ceiling Fan Installation', 'Faucet Replacement',
   'Leaking Faucet Repair', 'Toilet Replacement', 'Window Screen Repair', 'Caulking and Weatherproofing',
   'Handyman Services for Seniors', 'Mailbox Installation', 'Pressure Washing', 'Closet Door Replacement',
-  'Baseboard and Molding Installation', 'Interior Painting and Touch-Ups'];
+  'Baseboard and Molding Installation', 'Interior Painting and Touch-Ups', 'Railing Installation',
+  'Fence and Gate Repair', 'Porch Repair', 'Porch Step and Stair Repair', 'Siding Repair', 'Furniture Assembly'];
 
 const BUSINESS = {
   '@type': ['LocalBusiness', 'HomeAndConstructionBusiness'],
@@ -49,7 +50,12 @@ const BUSINESS = {
     propertyID: 'Pennsylvania Home Improvement Contractor Registration',
     value: 'PA217831',
   },
-  sameAs: ['https://www.facebook.com/HandledHomePGH/'],
+  // Facebook page and Google Business Profile (Maps). Hours must match the Google profile.
+  sameAs: ['https://www.facebook.com/HandledHomePGH/', 'https://www.google.com/maps?cid=6107344538675825405'],
+  openingHoursSpecification: [
+    { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '07:00', closes: '19:00' },
+    { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '08:00', closes: '17:00' },
+  ],
   priceRange: '$$',
   image: SITE + 'social-preview-v5.png',
   logo: { '@type': 'ImageObject', url: SITE + 'handled-home-logo-cropped.svg' },
